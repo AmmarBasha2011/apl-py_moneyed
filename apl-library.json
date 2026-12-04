@@ -1,0 +1,20 @@
+{
+  "name": "py_moneyed",
+  "package": "py-moneyed",
+  "version": "1.0.0",
+  "title": "مكتبة py_moneyed — مكتبة moneyed للغة APL للغة APL",
+  "description": "مكتبة moneyed للغة APL. كلمات عربية للغة APL تلف حزمة moneyed.",
+  "entry": "py_moneyed_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "py-moneyed"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "py_moneyed"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-py_moneyed"
+}
