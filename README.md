@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة py_moneyed للغة APL
 
 مكتبة moneyed للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `moneyed`.
